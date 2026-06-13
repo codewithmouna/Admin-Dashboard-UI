@@ -1,0 +1,452 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard UI</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Icons CDN (Font Awesome) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <div class="dashboard-container">
+        <!-- SIDEBAR NAVIGATION -->
+        <aside class="sidebar" id="sidebar">
+            <!-- Logo -->
+            <div class="sidebar-header">
+                <div class="logo">
+                    <i class="fas fa-layer-group"></i>
+                    <span class="logo-text">Dashboard</span>
+                </div>
+                <button class="sidebar-toggle" id="sidebarToggle">
+                    <i class="fas fa-chevron-left"></i>
+                </button>
+            </div>
+
+            <!-- Navigation Menu -->
+            <nav class="sidebar-nav">
+                <ul>
+                    <li class="nav-item active">
+                        <a href="#" class="nav-link">
+                            <i class="fas fa-home"></i>
+                            <span>Dashboard</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#" class="nav-link">
+                            <i class="fas fa-chart-line"></i>
+                            <span>Analytics</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#" class="nav-link">
+                            <i class="fas fa-shopping-cart"></i>
+                            <span>Orders</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#" class="nav-link">
+                            <i class="fas fa-users"></i>
+                            <span>Users</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#" class="nav-link">
+                            <i class="fas fa-file-invoice"></i>
+                            <span>Reports</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#" class="nav-link">
+                            <i class="fas fa-cog"></i>
+                            <span>Settings</span>
+                        </a>
+                    </li>
+                </ul>
+            </nav>
+
+            <!-- Sidebar Footer -->
+            <div class="sidebar-footer">
+                <a href="#" class="nav-link">
+                    <i class="fas fa-sign-out-alt"></i>
+                    <span>Logout</span>
+                </a>
+            </div>
+        </aside>
+
+        <!-- MAIN CONTENT -->
+        <main class="main-content">
+            <!-- TOP NAVBAR -->
+            <header class="navbar">
+                <div class="navbar-left">
+                    <button class="mobile-toggle" id="mobileToggle">
+                        <i class="fas fa-bars"></i>
+                    </button>
+                    <h1 class="page-title">Dashboard Overview</h1>
+                </div>
+
+                <div class="navbar-center">
+                    <div class="search-bar">
+                        <i class="fas fa-search"></i>
+                        <input type="text" placeholder="Search anything...">
+                    </div>
+                </div>
+
+                <div class="navbar-right">
+                    <button class="icon-btn notification-btn">
+                        <i class="fas fa-bell"></i>
+                        <span class="badge">3</span>
+                    </button>
+
+                    <button class="icon-btn theme-toggle" id="themeToggle">
+                        <i class="fas fa-moon"></i>
+                    </button>
+
+                    <div class="profile-dropdown">
+                        <button class="profile-btn">
+                            <img src="https://ui-avatars.com/api/?name=John+Doe&background=38BDF8&color=fff"
+                                alt="Profile" class="profile-avatar">
+                            <span>John Doe</span>
+                            <i class="fas fa-chevron-down"></i>
+                        </button>
+                        <div class="dropdown-menu">
+                            <a href="#">Profile</a>
+                            <a href="#">Settings</a>
+                            <a href="#">Help</a>
+                            <hr>
+                            <a href="#">Logout</a>
+                        </div>
+                    </div>
+                </div>
+            </header>
+
+            <!-- PAGE CONTENT -->
+            <div class="content-area">
+                <!-- ANALYTICS CARDS SECTION -->
+                <section class="analytics-section">
+                    <div class="section-header">
+                        <h2>Key Metrics</h2>
+                        <div class="time-filter">
+                            <button class="filter-btn active">This Month</button>
+                            <button class="filter-btn">Last Month</button>
+                            <button class="filter-btn">This Year</button>
+                        </div>
+                    </div>
+
+                    <div class="cards-grid">
+                        <!-- Revenue Card -->
+                        <div class="analytics-card">
+                            <div class="card-header">
+                                <h3>Revenue</h3>
+                                <span class="card-badge success">+12.5%</span>
+                            </div>
+                            <div class="card-value">$24,580</div>
+                            <div class="card-subtext">Total revenue this month</div>
+                            <div class="card-chart">
+                                <svg viewBox="0 0 100 30" class="mini-chart">
+                                    <polyline points="0,20 10,15 20,18 30,10 40,12 50,8 60,14 70,6 80,10 90,5 100,3"
+                                        fill="none" stroke="#38BDF8" stroke-width="2" />
+                                </svg>
+                            </div>
+                        </div>
+
+                        <!-- Users Card -->
+                        <div class="analytics-card">
+                            <div class="card-header">
+                                <h3>Total Users</h3>
+                                <span class="card-badge success">+8.2%</span>
+                            </div>
+                            <div class="card-value">4,283</div>
+                            <div class="card-subtext">Active users this month</div>
+                            <div class="card-chart">
+                                <svg viewBox="0 0 100 30" class="mini-chart">
+                                    <polyline points="0,15 10,12 20,10 30,8 40,6 50,4 60,5 70,3 80,2 90,1 100,0"
+                                        fill="none" stroke="#10B981" stroke-width="2" />
+                                </svg>
+                            </div>
+                        </div>
+
+                        <!-- Orders Card -->
+                        <div class="analytics-card">
+                            <div class="card-header">
+                                <h3>Orders</h3>
+                                <span class="card-badge danger">-4.3%</span>
+                            </div>
+                            <div class="card-value">1,852</div>
+                            <div class="card-subtext">New orders received</div>
+                            <div class="card-chart">
+                                <svg viewBox="0 0 100 30" class="mini-chart">
+                                    <polyline points="0,8 10,10 20,6 30,12 40,4 50,14 60,8 70,10 80,6 90,12 100,8"
+                                        fill="none" stroke="#F59E0B" stroke-width="2" />
+                                </svg>
+                            </div>
+                        </div>
+
+                        <!-- Conversion Rate Card -->
+                        <div class="analytics-card">
+                            <div class="card-header">
+                                <h3>Conversion</h3>
+                                <span class="card-badge success">+2.1%</span>
+                            </div>
+                            <div class="card-value">3.24%</div>
+                            <div class="card-subtext">Conversion rate</div>
+                            <div class="card-chart">
+                                <svg viewBox="0 0 100 30" class="mini-chart">
+                                    <polyline points="0,18 10,16 20,14 30,12 40,10 50,8 60,6 70,4 80,3 90,2 100,1"
+                                        fill="none" stroke="#8B5CF6" stroke-width="2" />
+                                </svg>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- CHARTS SECTION -->
+                <section class="charts-section">
+                    <div class="charts-grid">
+                        <!-- Sales Chart -->
+                        <div class="chart-card">
+                            <div class="chart-header">
+                                <h3>Sales Overview</h3>
+                                <div class="chart-actions">
+                                    <button class="chart-btn">
+                                        <i class="fas fa-ellipsis-h"></i>
+                                    </button>
+                                </div>
+                            </div>
+                            <div class="chart-container">
+                                <svg viewBox="0 0 400 250" class="sales-chart">
+                                    <!-- Grid lines -->
+                                    <line x1="40" y1="220" x2="390" y2="220" stroke="#334155" stroke-width="1" />
+                                    <line x1="40" y1="170" x2="390" y2="170" stroke="#334155" stroke-width="0.5" />
+                                    <line x1="40" y1="120" x2="390" y2="120" stroke="#334155" stroke-width="0.5" />
+                                    <line x1="40" y1="70" x2="390" y2="70" stroke="#334155" stroke-width="0.5" />
+                                    <line x1="40" y1="20" x2="390" y2="20" stroke="#334155" stroke-width="0.5" />
+
+                                    <!-- Bars -->
+                                    <rect x="50" y="140" width="30" height="80" fill="#38BDF8" rx="4" />
+                                    <rect x="90" y="110" width="30" height="110" fill="#38BDF8" rx="4" />
+                                    <rect x="130" y="90" width="30" height="130" fill="#38BDF8" rx="4" />
+                                    <rect x="170" y="70" width="30" height="150" fill="#38BDF8" rx="4" />
+                                    <rect x="210" y="85" width="30" height="135" fill="#38BDF8" rx="4" />
+                                    <rect x="250" y="95" width="30" height="125" fill="#38BDF8" rx="4" />
+
+                                    <!-- X-axis labels -->
+                                    <text x="65" y="240" font-size="12" fill="#94A3B8">Jan</text>
+                                    <text x="105" y="240" font-size="12" fill="#94A3B8">Feb</text>
+                                    <text x="145" y="240" font-size="12" fill="#94A3B8">Mar</text>
+                                    <text x="185" y="240" font-size="12" fill="#94A3B8">Apr</text>
+                                    <text x="225" y="240" font-size="12" fill="#94A3B8">May</text>
+                                    <text x="265" y="240" font-size="12" fill="#94A3B8">Jun</text>
+                                </svg>
+                            </div>
+                            <div class="chart-footer">
+                                <div class="chart-stat">
+                                    <span>Total:</span>
+                                    <strong>$84,520</strong>
+                                </div>
+                                <div class="chart-stat">
+                                    <span>Average:</span>
+                                    <strong>$14,087</strong>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Revenue Breakdown -->
+                        <div class="chart-card">
+                            <div class="chart-header">
+                                <h3>Revenue by Source</h3>
+                                <div class="chart-actions">
+                                    <button class="chart-btn">
+                                        <i class="fas fa-ellipsis-h"></i>
+                                    </button>
+                                </div>
+                            </div>
+                            <div class="revenue-breakdown">
+                                <div class="breakdown-item">
+                                    <div class="breakdown-info">
+                                        <span class="breakdown-label">Direct Sales</span>
+                                        <span class="breakdown-value">$42,500</span>
+                                    </div>
+                                    <div class="progress-bar">
+                                        <div class="progress" style="width: 45%;"></div>
+                                    </div>
+                                </div>
+                                <div class="breakdown-item">
+                                    <div class="breakdown-info">
+                                        <span class="breakdown-label">Subscriptions</span>
+                                        <span class="breakdown-value">$28,300</span>
+                                    </div>
+                                    <div class="progress-bar">
+                                        <div class="progress" style="width: 30%;"></div>
+                                    </div>
+                                </div>
+                                <div class="breakdown-item">
+                                    <div class="breakdown-info">
+                                        <span class="breakdown-label">Partnerships</span>
+                                        <span class="breakdown-value">$18,720</span>
+                                    </div>
+                                    <div class="progress-bar">
+                                        <div class="progress" style="width: 20%;"></div>
+                                    </div>
+                                </div>
+                                <div class="breakdown-item">
+                                    <div class="breakdown-info">
+                                        <span class="breakdown-label">Referrals</span>
+                                        <span class="breakdown-value">$9,480</span>
+                                    </div>
+                                    <div class="progress-bar">
+                                        <div class="progress" style="width: 10%;"></div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- NOTIFICATIONS & ACTIVITY PANEL -->
+                <section class="activity-section">
+                    <div class="section-header">
+                        <h2>Recent Activity</h2>
+                    </div>
+
+                    <div class="activity-grid">
+                        <!-- Recent Orders -->
+                        <div class="activity-card">
+                            <h3>Recent Orders</h3>
+                            <div class="activity-list">
+                                <div class="activity-item">
+                                    <div class="activity-icon success">
+                                        <i class="fas fa-check"></i>
+                                    </div>
+                                    <div class="activity-content">
+                                        <div class="activity-title">Order #2841</div>
+                                        <div class="activity-text">Completed by John D.</div>
+                                    </div>
+                                    <div class="activity-time">2 mins ago</div>
+                                </div>
+                                <div class="activity-item">
+                                    <div class="activity-icon warning">
+                                        <i class="fas fa-clock"></i>
+                                    </div>
+                                    <div class="activity-content">
+                                        <div class="activity-title">Order #2840</div>
+                                        <div class="activity-text">Processing order</div>
+                                    </div>
+                                    <div class="activity-time">15 mins ago</div>
+                                </div>
+                                <div class="activity-item">
+                                    <div class="activity-icon danger">
+                                        <i class="fas fa-times"></i>
+                                    </div>
+                                    <div class="activity-content">
+                                        <div class="activity-title">Order #2839</div>
+                                        <div class="activity-text">Cancelled by customer</div>
+                                    </div>
+                                    <div class="activity-time">1 hour ago</div>
+                                </div>
+                                <div class="activity-item">
+                                    <div class="activity-icon success">
+                                        <i class="fas fa-check"></i>
+                                    </div>
+                                    <div class="activity-content">
+                                        <div class="activity-title">Order #2838</div>
+                                        <div class="activity-text">Shipped</div>
+                                    </div>
+                                    <div class="activity-time">3 hours ago</div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Notifications -->
+                        <div class="activity-card">
+                            <h3>Notifications</h3>
+                            <div class="activity-list">
+                                <div class="activity-item">
+                                    <div class="activity-icon info">
+                                        <i class="fas fa-info"></i>
+                                    </div>
+                                    <div class="activity-content">
+                                        <div class="activity-title">New User Signup</div>
+                                        <div class="activity-text">Sarah Johnson registered</div>
+                                    </div>
+                                    <div class="activity-time">5 mins ago</div>
+                                </div>
+                                <div class="activity-item">
+                                    <div class="activity-icon warning">
+                                        <i class="fas fa-exclamation-triangle"></i>
+                                    </div>
+                                    <div class="activity-content">
+                                        <div class="activity-title">Low Stock Alert</div>
+                                        <div class="activity-text">Product SKU: PRD-2024</div>
+                                    </div>
+                                    <div class="activity-time">1 hour ago</div>
+                                </div>
+                                <div class="activity-item">
+                                    <div class="activity-icon success">
+                                        <i class="fas fa-star"></i>
+                                    </div>
+                                    <div class="activity-content">
+                                        <div class="activity-title">Positive Review</div>
+                                        <div class="activity-text">5-star review received</div>
+                                    </div>
+                                    <div class="activity-time">2 hours ago</div>
+                                </div>
+                                <div class="activity-item">
+                                    <div class="activity-icon info">
+                                        <i class="fas fa-envelope"></i>
+                                    </div>
+                                    <div class="activity-content">
+                                        <div class="activity-title">New Message</div>
+                                        <div class="activity-text">Support ticket from customer</div>
+                                    </div>
+                                    <div class="activity-time">3 hours ago</div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Top Products -->
+                        <div class="activity-card">
+                            <h3>Top Products</h3>
+                            <div class="product-list">
+                                <div class="product-item">
+                                    <div class="product-info">
+                                        <div class="product-name">Premium Subscription</div>
+                                        <div class="product-stats">892 sold</div>
+                                    </div>
+                                    <div class="product-revenue">$44,600</div>
+                                </div>
+                                <div class="product-item">
+                                    <div class="product-info">
+                                        <div class="product-name">Pro Plan</div>
+                                        <div class="product-stats">654 sold</div>
+                                    </div>
+                                    <div class="product-revenue">$32,700</div>
+                                </div>
+                                <div class="product-item">
+                                    <div class="product-info">
+                                        <div class="product-name">Standard Package</div>
+                                        <div class="product-stats">521 sold</div>
+                                    </div>
+                                    <div class="product-revenue">$15,630</div>
+                                </div>
+                                <div class="product-item">
+                                    <div class="product-info">
+                                        <div class="product-name">Starter Kit</div>
+                                        <div class="product-stats">234 sold</div>
+                                    </div>
+                                    <div class="product-revenue">$7,020</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+            </div>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
